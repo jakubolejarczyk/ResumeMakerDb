@@ -11,7 +11,7 @@ CREATE TABLE resumes (
 		REFERENCES users(user_id),
 	name VARCHAR(255) NOT NULL,
 	job_title VARCHAR(255) NOT NULL,
-	summary VARCHAR(255) NOT NULL,
+	summary VARCHAR(MAX) NOT NULL,
 	is_selected BIT NOT NULL
 		CONSTRAINT df_resumes_is_selected
 		DEFAULT 0,
