@@ -81,6 +81,18 @@
           <AssociatedConnUserName />
           <FullPath>5_Create_Educations_Table.up.sql</FullPath>
         </FileNode>
+        <FileNode Name="6_Create_Experiences_Table.down.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:jakub\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>jakub\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>6_Create_Experiences_Table.down.sql</FullPath>
+        </FileNode>
+        <FileNode Name="6_Create_Experiences_Table.up.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:jakub\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>jakub\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>6_Create_Experiences_Table.up.sql</FullPath>
+        </FileNode>
       </Items>
     </LogicalFolder>
     <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
