@@ -117,6 +117,18 @@
           <AssociatedConnUserName />
           <FullPath>8_Create_SkillCategories_Table.up.sql</FullPath>
         </FileNode>
+        <FileNode Name="9_Create_Skills_Table.down.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:jakub\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>jakub\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>9_Create_Skills_Table.down.sql</FullPath>
+        </FileNode>
+        <FileNode Name="9_Create_Skills_Table.up.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:jakub\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>jakub\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>9_Create_Skills_Table.up.sql</FullPath>
+        </FileNode>
       </Items>
     </LogicalFolder>
     <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">

@@ -6,7 +6,7 @@ CREATE TABLE skill_categories (
 		CONSTRAINT pk_skill_categories
 		PRIMARY KEY,
 	resume_id INT NOT NULL
-		CONSTRAINT fk_skill_categories_resume_id
+		CONSTRAINT fk_skill_categories_resumes
 		FOREIGN KEY
 		REFERENCES resumes(resume_id),
 	name VARCHAR(255) NOT NULL,
