@@ -24,3 +24,4 @@ CREATE TABLE educations (
 		CONSTRAINT df_educations_updated_at
 		DEFAULT SYSDATETIME()
 );
+GO

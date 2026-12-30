@@ -23,3 +23,4 @@ CREATE TABLE experiences (
 		CONSTRAINT df_experiences_updated_at
 		DEFAULT	SYSDATETIME()
 );
+GO

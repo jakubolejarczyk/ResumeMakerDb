@@ -24,3 +24,4 @@ CREATE TABLE links (
 		CONSTRAINT df_links_updated_at
 		DEFAULT SYSDATETIME()
 );
+GO

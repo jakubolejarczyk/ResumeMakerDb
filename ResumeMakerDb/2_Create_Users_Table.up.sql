@@ -26,3 +26,4 @@ CREATE TABLE users (
 		CONSTRAINT df_users_updated_at
 		DEFAULT SYSDATETIME()
 );
+GO

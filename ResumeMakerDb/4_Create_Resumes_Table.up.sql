@@ -25,3 +25,4 @@ CREATE TABLE resumes (
 		CONSTRAINT df_resumes_updated_at
 		DEFAULT SYSDATETIME()
 );
+GO

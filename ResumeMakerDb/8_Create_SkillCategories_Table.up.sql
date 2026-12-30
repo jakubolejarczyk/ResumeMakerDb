@@ -20,3 +20,4 @@ CREATE TABLE skill_categories (
 		CONSTRAINT df_skill_categories_updated_at
 		DEFAULT SYSDATETIME()
 );
+GO
